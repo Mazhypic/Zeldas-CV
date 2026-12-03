@@ -1,0 +1,52 @@
+:root {
+    --sidebar-color: #080854;
+    --color-bg: #ffffff;
+    --color-text:  #020214;
+    --sidebar-text-color: #f0f8ff;
+
+}
+@media (prefers-color-scheme: dark) {
+    :root { 
+        --sidebar-color: #07008b;
+        --color-bg: #080854;
+        --color-text: #f0f8ff;
+        --sidebar-text-color: #f0f8ff;
+    }}
+
+body {
+    font-size: 20px;
+    padding: 2rem;
+    font-family:'Nunito', sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+
+.wrapper {
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+    display: flex;
+}
+
+.sidebar {
+    flex-grow: 1;
+    flex-basis:20rem;
+}
+
+aside {
+    background-color: var(--sidebar-color);
+    color: var(--sidebar-text-color);
+    padding: 1rem;
+}
+
+.main {
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+}
+
+
+img {
+    max-width: 100%;
+}
