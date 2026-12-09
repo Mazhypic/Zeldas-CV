@@ -32,6 +32,7 @@ body {
 .sidebar {
     flex-grow: 1;
     flex-basis:20rem;
+    border-radius: 20px;
 }
 
 aside {
@@ -40,13 +41,26 @@ aside {
     padding: 1rem;
 }
 
+
+
 .main {
     flex-grow: 999;
     flex-basis: 0;
     min-width: 50%;
 }
 
-
 img {
+    max-width: 270px;
+}
+
+.bildklass {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.sidebar img {
     max-width: 100%;
+    border-radius: 100%;
+    display: block;
+    margin: auto;
 }
